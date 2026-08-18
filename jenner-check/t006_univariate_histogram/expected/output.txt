@@ -1,0 +1,237 @@
+                        gender=F
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                       44.200000    Sum Observations          442.000000
+Std Deviation              11.341174    Variance                  128.622222
+Skewness                   -0.501259    Kurtosis                   -0.166787
+Uncorrected SS          20694.000000    Corrected SS             1157.600000
+Coeff Variation            25.658764    Std Error Mean              3.586394
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      44.200000  Std Deviation   11.341174
+Median    46.500000  Variance       128.622222
+Mode      49.000000  Range           37.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      23.000000
+1%          23.000000
+5%          23.000000
+10%         28.000000
+25% Q1      35.000000
+50% Median  46.500000
+75% Q3      50.000000
+90%         58.500000
+95%         60.000000
+99%         60.000000
+100% Max    60.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+23.000000         3  49.000000         5
+33.000000         2  49.000000         7
+35.000000         6  50.000000         9
+42.000000         4  57.000000         1
+44.000000         8  60.000000        10
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  12.32436    Pr > |t|    <.0001
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                        gender=F
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  super
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                       82.800000    Sum Observations          828.000000
+Std Deviation              26.507022    Variance                  702.622222
+Skewness                   -0.064609    Kurtosis                    0.463080
+Uncorrected SS          74882.000000    Corrected SS             6323.600000
+Coeff Variation            32.013312    Std Error Mean              8.382256
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      82.800000  Std Deviation   26.507022
+Median    85.000000  Variance       702.622222
+Mode              .  Range           92.000000
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       35.000000
+1%           35.000000
+5%           35.000000
+10%          45.000000
+25% Q1       73.000000
+50% Median   85.000000
+75% Q3       89.000000
+90%         121.500000
+95%         127.000000
+99%         127.000000
+100% Max    127.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+35.000000         3   86.000000         2
+55.000000         6   87.000000        10
+73.000000         7   89.000000         8
+76.000000         5  116.000000         4
+84.000000         1  127.000000         9
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  9.878009    Pr > |t|    <.0001
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                        gender=M
+
+                                                The UNIVARIATE Procedure
+                                                     Variable:  age
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                       42.800000    Sum Observations          428.000000
+Std Deviation              17.099708    Variance                  292.400000
+Skewness                    0.190308    Kurtosis                   -1.982742
+Uncorrected SS          20950.000000    Corrected SS             2631.600000
+Coeff Variation            39.952588    Std Error Mean              5.407402
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      42.800000  Std Deviation   17.099708
+Median    39.500000  Variance       292.400000
+Mode      31.000000  Range           43.000000
+
+Quantiles (Definition 5)
+
+Quantile     Estimate
+----------  ---------
+0% Min      23.000000
+1%          23.000000
+5%          23.000000
+10%         24.000000
+25% Q1      27.000000
+50% Median  39.500000
+75% Q3      58.000000
+90%         65.000000
+95%         66.000000
+99%         66.000000
+100% Max    66.000000
+
+          Extreme Observations          
+
+      Lowest               Highest
+    Value       Obs      Value       Obs
+---------  --------  ---------  --------
+23.000000         1  48.000000         6
+25.000000        10  55.000000         5
+27.000000         9  58.000000         7
+31.000000         4  64.000000         2
+31.000000         8  66.000000         3
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  7.915076    Pr > |t|    <.0001
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+
+
+                        gender=M
+
+                                                The UNIVARIATE Procedure
+                                                    Variable:  super
+
+                                                        Moments
+
+N                                 10    Sum Weights                       10
+Mean                       90.400000    Sum Observations          904.000000
+Std Deviation              25.456717    Variance                  648.044444
+Skewness                   -0.116077    Kurtosis                    1.653842
+Uncorrected SS          87554.000000    Corrected SS             5832.400000
+Coeff Variation            28.160085    Std Error Mean              8.050121
+
+          Basic Statistical Measures          
+
+Location             Variability              
+--------  ---------  -------------  ----------
+Mean      90.400000  Std Deviation   25.456717
+Median    87.000000  Variance       648.044444
+Mode      86.000000  Range           97.000000
+
+     NOTE: The mode displayed is the smallest of 2 modes with a count of 2.
+
+Quantiles (Definition 5)
+
+Quantile      Estimate
+----------  ----------
+0% Min       40.000000
+1%           40.000000
+5%           40.000000
+10%          59.000000
+25% Q1       80.000000
+50% Median   87.000000
+75% Q3      110.000000
+90%         124.000000
+95%         137.000000
+99%         137.000000
+100% Max    137.000000
+
+          Extreme Observations           
+
+      Lowest               Highest
+    Value       Obs       Value       Obs
+---------  --------  ----------  --------
+40.000000         1   88.000000         2
+78.000000         6   88.000000         8
+80.000000         9  110.000000         3
+86.000000         4  111.000000         7
+86.000000        10  137.000000         5
+
+
+                                               Tests for Location: Mu0=0
+ 
+                                    Test           -Statistic-    -----p Value------
+
+                                    Student's t    t  11.22965    Pr > |t|    <.0001
+                                    Sign           M         5    Pr >= |M|   0.0020
+                                    Signed Rank    S      27.5    Pr >= |S|   0.0020
+

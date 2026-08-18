@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-18T03:26:00Z",
+  "_captured_run_id": "r_bf828479a0c14ce8b3dc1fbb37ef9c3c",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote a (2 rows, 3 columns).",
+    "NOTE: Wrote b (2 rows, 3 columns).",
+    "NOTE: MERGE statement used without BY variables. Performing positional merge (row 1 with row 1, etc.).",
+    "NOTE: Wrote new1 (2 rows, 4 columns).",
+    "NOTE: Wrote new2 (3 rows, 4 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

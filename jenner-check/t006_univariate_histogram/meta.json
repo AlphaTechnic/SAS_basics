@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_univariate_histogram",
+  "source_file": "self_study/01_1_proc_univariate_HISTOGRAM.sas",
+  "source_blob_sha": "6c64ca68211cbac5fd1d4ba46466ff9908f8d650",
+  "source_commit": "324848798e3b6cacca653c5e72f1b5ee2ae1aeb0",
+  "notes": "Unmodified: script already fully self-contained (inline cards; data). PROC UNIVARIATE with CLASS gender and a HISTOGRAM statement (custom midpoints/vaxis/outhistogram=) produces full moments/quantiles per gender group plus the outhisto dataset."
+}

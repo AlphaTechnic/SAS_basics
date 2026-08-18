@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_retain_running_total",
+  "source_file": "class/day3_1_retain.sas",
+  "source_blob_sha": "c3bf580aaedab87095ce40ea787383b181845f82",
+  "source_commit": "324848798e3b6cacca653c5e72f1b5ee2ae1aeb0",
+  "notes": "Unmodified: script already fully self-contained (inline cards; data). RETAIN accumulates a running total across 10 input rows; PROC PRINT confirms the cumulative sum 1,3,6,...,55."
+}

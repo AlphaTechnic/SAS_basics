@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T03:30:00Z",
+  "_captured_run_id": "r_8c752e947c6440e8b42a00ffdb090eb5",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 12 rows from DATALINES.",
+    "NOTE: Output dataset n_score has 9 observations and 6 variables.",
+    "NOTE: PROC PRINT completed: 9 observations printed, 6 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
