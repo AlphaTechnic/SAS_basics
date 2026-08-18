@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_summary_output",
+  "source_file": "class/day6_3_summary.sas",
+  "source_blob_sha": "38a2afdf37529cd02ee0d3536e75ecdffe6e3eb4",
+  "source_commit": "324848798e3b6cacca653c5e72f1b5ee2ae1aeb0",
+  "notes": "Unmodified: script already fully self-contained (inline datalines; data). PROC SUMMARY with two-level CLASS and OUTPUT OUT= named mean() stats; PROC PRINT of the resulting summary dataset with _TYPE_/_FREQ_."
+}

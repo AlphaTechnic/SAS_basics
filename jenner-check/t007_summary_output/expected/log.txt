@@ -1,0 +1,16 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA score
+
+NOTE: Processing inline DATALINES (3 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote score (12 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC MEANS
+NOTE: Output dataset n_score has 9 observations and 6 variables.
+NOTE: PROC MEANS statement used.
+NOTE: PROC PRINT data=n_score
+
+NOTE: PROC PRINT completed: 9 observations printed, 6 variables

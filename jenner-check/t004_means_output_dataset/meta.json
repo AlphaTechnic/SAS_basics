@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_means_output_dataset",
+  "source_file": "midterm_exam_practice/04_1_PROC_MEANS.sas",
+  "source_blob_sha": "e378a37d223a09f22056e720fb53df48840840dd",
+  "source_commit": "324848798e3b6cacca653c5e72f1b5ee2ae1aeb0",
+  "notes": "Unmodified: script already fully self-contained (inline cards; data). Exercises PROC MEANS with single and multi-level CLASS, plus OUTPUT OUT= with named mean()/std() stats for two analysis variables."
+}

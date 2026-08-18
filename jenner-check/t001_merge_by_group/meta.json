@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_merge_by_group",
+  "source_file": "class/day2_3_merge_and_by.sas",
+  "source_blob_sha": "ed472efdfb1f5f4c1441359975a2cfea09fcb420",
+  "source_commit": "324848798e3b6cacca653c5e72f1b5ee2ae1aeb0",
+  "notes": "Unmodified: script already fully self-contained (inline cards; data). Contrasts positional MERGE (no BY) vs BY-group MERGE, printing both. Runs unchanged on Jenner."
+}

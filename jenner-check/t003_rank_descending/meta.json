@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_rank_descending",
+  "source_file": "class/day4_3_rank.sas",
+  "source_blob_sha": "df7acdcaa0f74a6330c22fd10ee57b278f2cec34",
+  "source_commit": "324848798e3b6cacca653c5e72f1b5ee2ae1aeb0",
+  "notes": "Unmodified except dropping a commented-out `where gender='f';` debug line and one blank-comment cleanup; still fully self-contained (inline cards; data). PROC RANK with ties=low descending correctly orders super values 88>84>69>66>40 to ranks 1..5."
+}

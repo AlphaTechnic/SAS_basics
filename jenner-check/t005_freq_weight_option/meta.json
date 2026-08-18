@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_freq_weight_option",
+  "source_file": "self_study/02_3_proc_FREQ_weight.sas",
+  "source_blob_sha": "b06b38c1ee0741a036fc43d7656b412ed30536bf",
+  "source_commit": "324848798e3b6cacca653c5e72f1b5ee2ae1aeb0",
+  "notes": "Unmodified: script already fully self-contained (inline cards; data). PROC FREQ WEIGHT statement treats the `count` column as pre-tabulated frequency; cross-tab totals (108) correctly reflect summed weights rather than raw observation count (12)."
+}
